@@ -1,0 +1,58 @@
+@import url('https://fonts.googleapis.com/css2?family=Bai+Jamjuree:ital,wght@0,200;0,300;0,400;0,500;0,600;0,700;1,200;1,300;1,400;1,500;1,600;1,700&family=Manrope:wght@200..800&family=Open+Sans:ital,wght@0,300..800;1,300..800&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
+
+    body{
+        background-color: hsl(218, 23%, 16%);
+        color: #fff;
+        font-family: 'Manrope', sans-serif;
+    }
+
+    .container{
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        min-height: 100vh;
+    }
+
+    .card{
+        width: 320px;
+        background-color: hsl(217, 19%, 24%);
+        padding: 30px;
+        position: relative;
+        border-radius: 10px;
+    }
+
+    #ad-id{
+        text-align: center;
+        color:hsl(150, 100%, 66%);
+        letter-spacing: 3px;
+        margin-top: 0;
+        margin-bottom: 20px;
+    }
+
+    .divider{
+        width: 100%;
+        margin-bottom: 20px;
+    }
+
+    #dice{
+        position: absolute;
+        bottom: -20px;
+        left: 167px;
+        background-color: hsl(150, 100%, 66%);
+        border-radius: 50%;
+        padding: 10px;
+    }
+
+    #ad-text{
+        margin-top: 10px;
+        margin-bottom: 30px;
+        font-size: 20px;
+    }
+
+
+
+    @media (max-width: 330px) {
+       #dice{
+        left: 130px;
+       }
+    }
